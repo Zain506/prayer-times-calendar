@@ -46,8 +46,8 @@ day to show changes.
   them to `data/jumuah.json`. If the homepage can't be read, the last saved
   times are used, the run shows a warning, and `data/jumuah.json` notes the
   error (`last_error`, `last_error_at`).
-- `.github/workflows/build-calendar.yml` runs it every Monday, on every push to
-  `main`, and by hand from the **Actions** tab, then commits
+- `.github/workflows/build-calendar.yml` runs it every Monday, daily from 1 to 14
+  January (to pick up the new year's timetable quickly), on every push to `main`, and by hand from the **Actions** tab, then commits
   `docs/prayer-times.ics` and `data/jumuah.json`.
 - GitHub Pages serves the `docs/` folder, giving the public link above.
 
