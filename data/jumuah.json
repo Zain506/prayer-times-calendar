@@ -1,11 +1,9 @@
 {
   "times": [
-    "12:30",
-    "13:05",
-    "13:30"
+    "12:20",
+    "12:50",
+    "13:20"
   ],
-  "read_at": "2026-10-30T11:03:02Z",
-  "source": "https://islamiccentreedgware.org/",
-  "last_error": "no Jumu'ah times found on the page",
-  "last_error_at": "2026-12-28T11:35:27Z"
+  "read_at": "2027-01-01T11:16:53Z",
+  "source": "https://islamiccentreedgware.org/"
 }
